@@ -1,7 +1,9 @@
-# Raukura Reading Room
+# Raukura Publishing
 
-Free public samples from Raukura Publishing.
+The website for Raukura Publishing (raukurapublishing.co.nz), a whānau publishing house from Te Tai Tokerau.
 
-- **papa-ika/**: *Papa Ika, tell us about the good old days* by Billie Jo Hohepa-Ropiha. Free sample: About This Book and chapters 1–7, read aloud.
+- **index.html**: home page (Look A "Feather white").
+- **lloyd/**: the page for *Papa Ika, tell us about the good old days* by Billie Jo Hohepa-Ropiha.
+- **papa-ika/**: free sample, About This Book and chapters 1–7, read aloud.
 
-The full books are not in this repository.
+Pages are built from `Documents/RAUKURA_PUBLISHING_WEBSITE/tools/build_draft4.py`. The full books are not in this repository.
