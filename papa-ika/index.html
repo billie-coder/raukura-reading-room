@@ -44,6 +44,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-of
 .hl{position:absolute;display:none;background:rgba(255,205,60,.5);mix-blend-mode:multiply;border-radius:3px;pointer-events:none;z-index:2;transition:left .08s linear,top .08s linear,width .08s linear}
 #now{color:var(--muted);font-size:13px;text-align:center;min-height:1.3em;max-width:min(680px,92vw);text-wrap:balance}
 @media (prefers-reduced-motion:reduce){.leaf{transition:none}}
+.reg{display:inline-block;background:#9a3b26;color:#fff;text-decoration:none;border-radius:20px;padding:8px 20px;font-size:15px}.reg:hover{filter:brightness(1.1)}.reg:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </style>
 <div class="wrap">
   <h1>Papa Ika, tell us about the good old days</h1>
@@ -57,6 +58,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-of
   <div id="now"></div>
   <div class="bar"><button id="prev">◀ Back</button><span id="lbl"></span><button id="next">Turn page ▶</button></div>
   <input type="range" id="jump" min="0" value="0" aria-label="Jump to a page">
+  <a class="reg" href="../lloyd/#contact">Register for the release date</a>
   <div class="hint">Tap the right page to turn forward, the left page to go back. Press Listen and the pages turn as the story is read. Turn the word highlight on or off any time. Free sample: About This Book and the first seven chapters, read aloud.</div>
 </div>
 <audio id="aud" preload="auto"></audio>
