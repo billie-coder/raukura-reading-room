@@ -26,7 +26,7 @@ p{margin:0 0 16px;max-width:36em}
 .hero{padding:70px 24px 84px;text-align:center}
 .hero .feather{width:46px;height:154px;color:var(--feather);display:block;margin:0 auto 26px}
 .hero .tag{font-style:italic;font-size:clamp(20px,2.4vw,26px);color:var(--muted);margin:0 auto 22px}
-.books{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px}
+.books{display:grid;grid-template-columns:1fr;max-width:420px;margin:34px auto 0;gap:26px}
 .book{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg)}
 .book .img{height:370px;display:flex;align-items:center;justify-content:center;background:var(--bg2);padding:22px}
 .book img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;box-shadow:0 10px 26px rgba(0,0,0,.35)}
@@ -86,6 +86,7 @@ footer p{margin:4px auto}
 <div class="books">
 <a class="book" href="lloyd/"><div class="img"><img src="img/front.jpg" width="800" height="1200" alt="Front cover of Papa Ika, tell us about the good old days"></div>
 <div class="txt"><h3>Papa Ika, tell us about the good old days</h3><span>The life of Lloyd Armstrong Downs, told by his granddaughter. Free sample to read and listen to.</span><span class="more">Visit Papa Ika’s page →</span></div></a>
+<template id="hidden-books"><!-- hidden for now, Billie 6 Dec 2026 -->
 <div class="book"><div class="img"><img src="img/ducks.jpg" width="900" height="900" alt="Front cover of The Ducks That Stopped the Train"></div>
 <div class="txt"><h3>Papa Ika and the Good Old Days</h3><span>Twelve picture books for children, in English and Te Reo Māori. Book 1: The Ducks That Stopped the Train.</span><span class="more">Coming soon</span></div></div>
 <div class="book soon"><div class="img"><svg class="feather" viewBox="0 0 60 200" aria-hidden="true">
@@ -95,6 +96,7 @@ footer p{margin:4px auto}
 <path d="M30 176 L30 198" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
 </svg></div>
 <div class="txt"><h3>More whānau stories</h3><span>More books from our whānau are on the way.</span><span class="more">Coming in time</span></div></div>
+</template>
 </div></div></section>
 
 <section id="about"><div class="wrap centre">
