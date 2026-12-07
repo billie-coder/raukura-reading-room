@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raukurapublishing.co.nz/sitemap.xml
