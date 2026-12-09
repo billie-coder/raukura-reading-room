@@ -70,6 +70,9 @@ footer p{margin:4px auto}
 .cform .btn{width:100%}
 .cform .hp{position:absolute;left:-9999px}
 .cmsg{text-align:center;margin-top:14px;min-height:1.4em}
+.cform select{font:inherit;font-size:17px;padding:12px 14px;border-radius:3px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.cform .tick{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:16px}.cform .tick input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--accent)}
+.rlist{display:grid;gap:18px;max-width:640px;margin:26px auto 0;text-align:left}.rlist blockquote{margin:0;border-left:2px solid var(--accent);padding:4px 0 4px 18px;font-style:italic}.rlist cite{display:block;font-style:normal;color:var(--muted);font-size:16px;margin-top:6px}
 </style><!-- MailerLite: sign-up list "Papa Ika paperback", form "Raukura website" -->
 <script>(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');ml('account','2845849');</script>
 <style>
@@ -89,7 +92,7 @@ footer p{margin:4px auto}
 <path d="M30 60 L44 44 M30 84 L47 66 M30 108 L47 90 M30 132 L46 114 M30 72 L14 56 M30 96 L13 78 M30 120 L14 102 M30 144 L16 128" stroke="var(--bg)" stroke-width="1.1" fill="none" opacity=".7"/>
 <path d="M30 176 L30 198" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
 </svg>RAUKURA PUBLISHING</a>
-<nav aria-label="Main"><a href="../">Home</a><a href="#book">The book</a><a href="#listen">Listen</a><a href="#inside">Inside</a><a href="#contact">News</a><a href="#ask">Contact</a></nav></header>
+<nav aria-label="Main"><a href="../">Home</a><a href="#book">The book</a><a href="#listen">Listen</a><a href="#inside">Inside</a><a href="#reviews">Reviews</a><a href="#contact">News</a><a href="#ask">Contact</a></nav></header>
 <div class="band" aria-hidden="true"></div>
 
 <section id="book"><div class="wrap two">
@@ -99,14 +102,14 @@ footer p{margin:4px auto}
 <p class="by">Told by his granddaughter, Billie Jo Hohepa-Ropiha</p>
 <p>At ninety-six and as sharp as a filleting knife, Lloyd Armstrong Downs takes us back to his boyhood in the 1930s, in a small Māori community in Northland, Aotearoa New Zealand.</p>
 <p>If you know Lloyd, you’ll know he loves to share a yarn or two. If you don’t yet, settle in.</p>
-<div class="btns"><a class="btn" href="../papa-ika/">Sample</a><a class="btn ghost" href="#contact">Tell me when it’s in print</a></div>
+<div class="btns"><a class="btn" href="../papa-ika/">Read the Book</a><a class="btn ghost" href="#contact">Tell me when it’s in print</a></div>
 <div class="facts"><span>Paperback · coming soon</span><span>188 pages</span><span>ISBN 978-1-0673397-0-8</span></div>
 </div></div></section>
 
 <section id="listen" class="alt"><div class="wrap centre">
 <p class="eyebrow">Sample</p><h2>Hear the first seven chapters</h2>
 <p>Turn the pages and listen as the story is read aloud, from his first memories to daily life on the farm. On your phone or computer.</p>
-<div class="btns" style="justify-content:center"><a class="btn" href="../papa-ika/">Sample</a></div>
+<div class="btns" style="justify-content:center"><a class="btn" href="../papa-ika/">Read the Book</a></div>
 </div></section>
 
 <section id="inside"><div class="wrap centre">
@@ -117,11 +120,29 @@ footer p{margin:4px auto}
 <div><b>Glossary</b><span>Te Reo Māori words and phrases from the story, with their meanings.</span></div>
 </div></div></section>
 
-<section id="contact" class="alt"><div class="wrap centre">
+<section id="reviews" class="alt"><div class="wrap centre">
+<p class="eyebrow">Reviews</p><h2>What readers say</h2>
+<p>Have you read or listened to Papa’s stories? We’d love to hear what you think.</p>
+<div class="rlist" id="rlist"></div>
+<form class="cform rform" action="https://formspree.io/f/mzegbvee" method="POST">
+<label>Your name<input type="text" name="name" required autocomplete="name"></label>
+<label>Where you’re from (optional)<input type="text" name="from" autocomplete="address-level2"></label>
+<label>Your email (optional, never shown)<input type="email" name="email" autocomplete="email"></label>
+<label>Stars (optional)<select name="stars"><option value="">Choose</option><option>★★★★★</option><option>★★★★</option><option>★★★</option><option>★★</option><option>★</option></select></label>
+<label>Your review<textarea name="review" required></textarea></label>
+<label class="tick"><input type="checkbox" name="ok_to_share" value="Yes, you may show my review and name on the website"><span>You may show my review and name on this page</span></label>
+<input type="hidden" name="_subject" value="New REVIEW for Papa Ika (raukurapublishing.co.nz)">
+<input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send my review</button>
+</form>
+<p class="cmsg" role="status" aria-live="polite"></p>
+<p class="small">Billie Jo reads every review before it goes on this page.</p>
+</div></section>
+<section id="contact"><div class="wrap centre">
 <p class="eyebrow">Stay in touch</p><h2>Be the first to know</h2>
 <p>Leave your email and we’ll tell you when the paperback is ready.</p>
 <div class="ml-embedded" data-form="Os1kBa"></div></div></section>
-<section id="ask"><div class="wrap centre">
+<section id="ask" class="alt"><div class="wrap centre">
 <p class="eyebrow">Contact us</p><h2>Ask us a question</h2>
 <p>Send us a message and Billie Jo will get back to you.</p>
 <form class="cform" id="cform" action="https://formspree.io/f/mzegbvee" method="POST">
@@ -135,8 +156,8 @@ footer p{margin:4px auto}
 <p class="cmsg" id="cmsg" role="status" aria-live="polite"></p>
 </div></section>
 <script>
-document.getElementById('cform').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=document.getElementById('cmsg'),b=f.querySelector('button');b.disabled=true;m.textContent='Sending…';
-try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(r.ok){f.reset();m.textContent='Thank you, your message has been sent. We’ll be in touch soon.';}else{m.textContent='Sorry, that didn’t send. Please try again.';}}catch(_){m.textContent='Sorry, that didn’t send. Please check your connection and try again.';}b.disabled=false;});
+document.querySelectorAll('form.cform').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();const m=f.nextElementSibling,b=f.querySelector('button'),rv=f.classList.contains('rform');b.disabled=true;m.textContent='Sending…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(r.ok){f.reset();m.textContent=rv?'Thank you for your review. Billie Jo will read it soon.':'Thank you, your message has been sent. We’ll be in touch soon.';}else{m.textContent='Sorry, that didn’t send. Please try again.';}}catch(_){m.textContent='Sorry, that didn’t send. Please check your connection and try again.';}b.disabled=false;}));
 </script>
 <div class="band" aria-hidden="true"></div>
 <footer><p><a class="back" href="../">← Raukura Publishing: all books</a></p><p>© 2026 Raukura Publishing</p></footer>
